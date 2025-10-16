@@ -4,34 +4,34 @@ body {
     color: #333;
     font-family: Lato, sans-serif;
 }
-.top-element {
+.app-header {
     width: 500px;
     margin: 0 auto;
     display: block;
     text-align: right;
 }
-.top-element img {
+.app-header img {
     width: 100%;
 }
-.top-element .more-info {
+.app-header .more-info-link {
     font-family: fantasy, cursive;
 }
 
 @media (max-width:768px) {
-.top-element { text-align: center;
+.app-header { text-align: center;
 }
 }
-.centered-main-page-element {
+.main-content {
     display: block;
     width: 500px;
     margin: 0 auto 0;
 }
-.task {
+.task-text {
     width: 56%;
     display: inline-block;
     flex-grow: 1
 }
-.task-row-wrapper {
+.task-input-group {
     display: flex;
 }
 ul {
@@ -58,7 +58,7 @@ button:hover {
 }
 /* Heading */
 h3,
-label[for="new-task"] {
+label[for="task-input"] {
     color: #333;
     font-weight: 700;
     font-size: 15px;
@@ -84,11 +84,11 @@ input[type="text"]:focus {
 }
 
 /* New Task */
-label[for="new-task"] {
+label[for="task-input"] {
     display: block;
     margin: 0 0 20px;
 }
-input#new-task {
+input#task-input {
     width: 318px;
 }
 
@@ -128,7 +128,7 @@ button.delete img:hover {
 }
 
 /* Completed */
-ul#completed-tasks label {
+ul#complete-tasks label {
     text-decoration: line-through
     color: #888;
 }
@@ -138,11 +138,11 @@ ul li input[type=text] {
     display:none
 }
 
-ul li.edit-mode input[type=text] {
+ul li.is-editing input[type=text] {
     display:inline-block;
     width:224px
 }
 
-ul li.edit-mode label {
+ul li.is-editing label {
     display:none;
 }
