@@ -29,7 +29,7 @@
 .task-label, .task-input {
     width: 56%;
     display: inline-block;
-    flex-grow: 1
+    flex-grow: 1;
 }
 .task-input-group {
     display: flex;
@@ -116,7 +116,7 @@
     width: 226px;
 }
 .task-input {
-    width: 226px
+    width: 226px;
 }
 .delete-icon {
     height: 2em;
@@ -129,18 +129,18 @@
 
 /* Completed */
 #complete-tasks .task-label {
-    text-decoration: line-through
+    text-decoration: line-through;
     color: #888;
 }
 
 /* Edit Task */
 .task-item .task-input {
-    display:none
+    display:none;
 }
 
 .task-item.is-editing .task-input {
     display:inline-block;
-    width:224px
+    width:224px;
 }
 
 .task-item.is-editing .task-label {
