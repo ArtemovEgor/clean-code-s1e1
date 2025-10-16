@@ -18,8 +18,9 @@
 }
 
 @media (max-width:768px) {
-    .app-header { text-align: center;
-}
+    .app-header {
+        text-align: center;
+    }
 }
 .main-content {
     display: block;
