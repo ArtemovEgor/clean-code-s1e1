@@ -6,57 +6,57 @@
     <link rel="stylesheet" href="style.css" media="screen" charset="utf-8">
   </head>
   <body class="app">
-    <header class="app-header">
-      <img class="header-image" src="./eisenhower-matrix.jpg" alt="Eisenhower Matrix showing task prioritization by urgency and importance">
-      <a class="more-info-link" href="https://goal-life.com/page/method/matrix-eisenhower">Want more details?</a>
+    <header class="header">
+      <img class="header__image" src="./eisenhower-matrix.jpg" alt="Eisenhower Matrix showing task prioritization by urgency and importance">
+      <a class="header__link" href="https://goal-life.com/page/method/matrix-eisenhower">Want more details?</a>
     </header>
 
-    <main class="main-content">
-      <section id="task-input-section">
+    <main class="main">
+      <section class="task-input">
         <h2 class="visually-hidden">Add Item</h2>
-        <form class="task-input-form" id="new-task-form">
-          <label class="new-task-label" for="task-input">Add Item</label>
-            <div class="task-input-group">
-              <input id="new-task-input" class="task-input" type="text">
-              <button class="button add-button">Add</button>
+        <form class="task-input__form" id="new-task-form">
+          <label class="task-input__label" for="new-task-input">Add Item</label>
+            <div class="task-input__group">
+              <input class="task-field" id="new-task-input" type="text">
+              <button class="button button--add">Add</button>
             </div>
         </form>
       </section>
 
-      <section class="task-section incomplete">
-        <h3 class="task-list-title">Todo</h3>
-          <ul id="incomplete-tasks">
-            <li class="task-item">
-              <input class="complete-task-checkbox" type="checkbox">
-              <label class="task-label">Pay Bills</label>
-              <input type="text" class="task-input">
-              <button class="button edit-button">Edit</button>
-              <button class="button delete-button">
-                <img class="delete-icon" src="./remove.svg" alt="Delete">
+      <section class="task-section task-section--incomplete">
+        <h3 class="task-section__title">Todo</h3>
+          <ul class="task-section__list">
+            <li class="task">
+              <input class="task__checkbox" type="checkbox">
+              <label class="task__label">Pay Bills</label>
+              <input type="text" class="task-field">
+              <button class="button button--edit">Edit</button>
+              <button class="button button--delete">
+                <img class="button__icon" src="./remove.svg" alt="Delete">
               </button>
             </li>
-            <li class="task-item is-editing">
-              <input class="complete-task-checkbox" type="checkbox">
-              <label class="task-label">Go Shopping</label>
-              <input type="text" value="Go Shopping" class="task-input">
-              <button class="button edit-button">Save</button>
-              <button class="button delete-button">
-                <img class="delete-icon" src="./remove.svg" alt="Delete">
+            <li class="task task--editing">
+              <input class="task__checkbox" type="checkbox">
+              <label class="task__label">Go Shopping</label>
+              <input class="task-field" type="text" value="Go Shopping">
+              <button class="button button--edit">Save</button>
+              <button class="button button--delete">
+                <img class="button__icon" src="./remove.svg" alt="Delete">
               </button>
             </li>
           </ul>
       </section>
       
-      <section class="task-section complete">
-        <h3 class="task-list-title">Completed</h3>
-        <ul id="complete-tasks">
-          <li class="task-item">
-            <input class="complete-task-checkbox" type="checkbox" checked>
-            <label class="task-label">See the Doctor</label>
-            <input type="text" class="task-input">
-            <button class="button edit-button">Edit</button>
-            <button class="button delete-button">
-              <img class="delete-icon" src="./remove.svg" alt="Delete">
+      <section class="task-section task-section--complete">
+        <h3 class="task-section__title">Completed</h3>
+        <ul class="task-section__list" id="complete-tasks">
+          <li class="task">
+            <input class="task__checkbox" type="checkbox" checked>
+            <label class="task__label">See the Doctor</label>
+            <input type="text" class="task-field">
+            <button class="button button--edit">Edit</button>
+            <button class="button button--delete">
+              <img class="button__icon" src="./remove.svg" alt="Delete">
             </button>
           </li>
         </ul>
