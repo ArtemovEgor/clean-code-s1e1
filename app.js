@@ -39,6 +39,7 @@ var createNewTaskElement=function(taskString){
 
     //Each elements, needs appending
     checkBox.type="checkbox";
+    checkBox.className="task__checkbox";
     editInput.type="text";
     editInput.className="task-field";
 
@@ -47,6 +48,7 @@ var createNewTaskElement=function(taskString){
 
     deleteButton.className="button button--delete";
     deleteButtonImg.src='./remove.svg';
+    deleteButtonImg.className = "button__icon";
     deleteButton.appendChild(deleteButtonImg);
 
 
@@ -61,7 +63,8 @@ var createNewTaskElement=function(taskString){
 
 
 
-var addTask=function(){
+var addTask=function(e){
+    e.preventDefault();
     console.log("Add Task...");
     //Create a new list item with the text from the #new-task:
     if (!taskInput.value) return;
